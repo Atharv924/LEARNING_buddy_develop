@@ -31,8 +31,8 @@ Learning Buddy is designed to make programming education easier and more accessi
 <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/6b794e64-41c3-4ded-9278-5556e0df84ab" />
 <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/38b665cd-2070-48e7-a62d-8d665182f3f6" />
 <img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/11236ad5-d912-4c0b-b5ce-8a4fc594bafb" />
-## 📖 What I Learned
 
+## 📖 What I Learned
 - Android application development using Java.
 - Firebase integration and backend concepts.
 - Designing user-friendly mobile interfaces.
